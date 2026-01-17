@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transport>
+    <means type="tram">
+        <name>Tram</name>
+        <fuel>Electricity</fuel>
+        <averageSpeed unit="km/h">40</averageSpeed>
+        <capacity>90</capacity>
+        <usage>Urban transport</usage>
+    </means>
+    <means id="T2" type="bicycle">
+        <name>Bicycle</name>
+        <fuel>Human power</fuel>
+        <averageSpeed unit="km/h">15</averageSpeed>
+        <capacity>1</capacity>
+        <usage>Short trips</usage>
+    </means>
+    <means id="T3" type="bus">
+        <name>Bus</name>
+        <fuel>Diesel</fuel>
+        <averageSpeed unit="km/h">50</averageSpeed>
+        <capacity>50</capacity>
+        <usage>Public transport</usage>
+    </means>
+</transport>

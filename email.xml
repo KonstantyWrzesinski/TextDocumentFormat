@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<email>
+    <sender>
+        <name>sender</name>
+        <address>email@example.com</address>
+    </sender>
+    <recipient>
+        <name>recipent</name>
+        <address>email2@example.com</address>
+    </recipient>
+    <subject>subject</subject>
+    <body>body</body>
+</email>
+
